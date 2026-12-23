@@ -9,7 +9,7 @@ resource "kubernetes_manifest" "argocd_dev_application" {
     spec = {
       project = "default"
       source = {
-        repoURL        = "https://github.com/altitoo/kubernetes-deployment-gitops-argocd.git"
+        repoURL        = "https://github.com/altitoo/AlbertoVicTech.git"
         targetRevision = "HEAD"
         path           = "2-kubernetes-monitoring/web/overlays/dev"
       }
@@ -38,7 +38,7 @@ resource "kubernetes_manifest" "argocd_pre_application" {
     spec = {
       project = "default"
       source = {
-        repoURL        = "https://github.com/altitoo/kubernetes-deployment-gitops-argocd.git"
+        repoURL        = "https://github.com/altitoo/AlbertoVicTech.git"
         targetRevision = "HEAD"
         path           = "2-kubernetes-monitoring/web/overlays/pre"
       }
@@ -67,7 +67,7 @@ resource "kubernetes_manifest" "argocd_pro_application" {
     spec = {
       project = "default"
       source = {
-        repoURL        = "https://github.com/altitoo/kubernetes-deployment-gitops-argocd.git"
+        repoURL        = "https://github.com/altitoo/AlbertoVicTech.git"
         targetRevision = "HEAD"
         path           = "2-kubernetes-monitoring/web/overlays/pro"
       }
