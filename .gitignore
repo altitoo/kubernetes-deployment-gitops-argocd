@@ -396,3 +396,8 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Terraform: el estado guarda contraseñas en claro y los proveedores se descargan con `terraform init`
+.terraform/
+*.tfstate
+*.tfstate.*
